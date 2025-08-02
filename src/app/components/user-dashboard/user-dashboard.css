@@ -1,0 +1,82 @@
+.glownest-text {
+  font-family: 'Brush Script MT', cursive;
+  font-size: 2rem;
+  color: #e91e63;
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  color: #e91e63 !important; /* Stylish pink */
+}
+.bg-pink {
+  color: #e91e63;
+  background-color:#e91e63  !important; /* You can change to your theme pink */
+  color: white;
+}
+
+.search-box {
+  border: 2px solid #d63384;
+  border-radius: 30px;
+  overflow: hidden;
+  background-color: white;
+  width: 280px;
+  transition: all 0.3s ease;
+}
+
+.search-box input:focus {
+  box-shadow: none;
+}
+
+.bg-pink {
+  background-color: #d63384 !important;
+}
+
+.text-pink {
+  color: #d63384 !important;
+}
+
+footer.bg-light {
+  background-color: #fff0f5 !important; /* Nykaa soft pink */
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  color: #444;
+  border-top: 1px solid #f0d5e4;
+}
+
+footer h6 {
+  color: #d63384; /* Nykaa pink */
+  font-weight: 600;
+  font-size: 16px;
+}
+
+footer a {
+  color: #444;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+footer a:hover {
+  color: #d63384;
+  text-decoration: underline;
+}
+
+footer .fs-5 {
+  color: #d63384;
+}
+
+footer .fs-5:hover {
+  color: #b02060;
+  transform: scale(1.1);
+}
+
+footer .border-top {
+  border-color: #eecde3 !important;
+}
+
+footer p {
+  font-size: 13px;
+  color: #666;
+}
+
+

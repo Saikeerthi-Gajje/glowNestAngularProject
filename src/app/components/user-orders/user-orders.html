@@ -1,0 +1,34 @@
+<div class="container">
+    <div class="row">
+
+        <div class="col-md-12" *ngIf="products.length!=0; else elseBock">
+            <table class="table table-bordered">
+    <tr>
+        
+        <th>Product ID</th>
+        <th>Product Name </th>
+        <th>Produc Image</th>
+        <th>Product Price</th>
+        <th>Order at</th>
+        <th>Delivery Location</th>
+        <th>Phone No.</th>
+    </tr>
+    <tr *ngFor="let p of products">
+        
+        <td>{{p.productId}}</td>
+        <td>{{p.productName}}</td>
+        <td><img [src]="p.productImage" alt="{{p.productName}}" width="100"></td>
+        <td>{{p.productPrice}}</td>
+        <td>{{p.orderedDate | date:'dd/MM/yyyy'}}</td>
+        <td>{{p.address}}</td>
+        <td>{{p.phone}}</td>
+    </tr>
+</table>
+
+        </div>
+        <ng-template #elseBock>
+            <h1>No orders</h1>
+            <br><br><br><br><br><br><br><br><br><br><br>
+        </ng-template>
+    </div>
+</div>

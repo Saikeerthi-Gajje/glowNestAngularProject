@@ -1,0 +1,27 @@
+.text-floral{
+  color: #d63384;
+}
+
+
+.btn-floral {
+  background-color: #d63384;
+  color: white;
+  border-radius: 25px;
+  transition: 0.3s ease;
+}
+
+.btn-floral:hover {
+  background-color: #b52a6f;
+}
+
+.btn-outline-floral {
+  border: 2px solid #d63384;
+  color: #6c3483;
+  border-radius: 20px;
+  transition: 0.3s ease;
+}
+
+.btn-outline-floral:hover {
+  background-color: #d63384;
+  color: white;
+}

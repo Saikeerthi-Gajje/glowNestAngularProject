@@ -1,0 +1,122 @@
+<!-- Top Navbar -->
+<nav class="navbar navbar-expand-md bg-white text-dark sticky-top shadow-sm">
+  <div class="container">
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold glownest-text mb-0" routerLink="/user/home">
+      GlowNest
+    </a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#adminNavbar"
+      aria-controls="adminNavbar" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Centered nav links -->
+    <div class="collapse navbar-collapse" id="adminNavbar">
+      <ul class="navbar-nav mx-auto fw-bold text-center gap-md-4 gap-2">
+        <li class="nav-item">
+          <a class="nav-link text-pink" routerLink="/user/home" routerLinkActive="active">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-pink" routerLink="/user/view" routerLinkActive="active">Products</a>
+        </li>
+
+        <!-- Search bar (non-rounded, icon aligned inside) -->
+        <li class="nav-item d-flex align-items-center">
+          <form class="d-flex input-group" role="search">
+            <input class="form-control" type="search" [(ngModel)]="data" placeholder="Search products" aria-label="Search"
+              style="width: 200px; font-size: 0.85rem; border: 1px solid #ccc; box-shadow: none;">
+            <button class="btn" type="submit"
+              style="background-color: #ff91bb; border: 1px solid #ff91bb; padding: 6px 10px;"
+              (click)="searchnow()">
+              <i class="fa fa-search text-dark"></i>
+            </button>
+          </form>
+        </li>
+
+
+        <!-- Cart with badge (fixed) -->
+        <li class="nav-item">
+          <a class="nav-link text-pink px-2 position-relative d-inline-block" style="width: max-content;"
+            routerLink="/user/cart" routerLinkActive="active">
+            <i class="fa-solid fa-cart-shopping fa-lg"></i>
+            <span class="position-absolute top-30 start-100 translate-middle badge rounded-pill bg-pink"
+              style="font-size: 0.6rem; padding: 2px 6px; min-width: 18px;">
+              {{ len }}
+            </span>
+          </a>
+        </li>
+
+
+        <li class="nav-item">
+          <a class="nav-link text-pink" routerLink="/user/orders" routerLinkActive="active">
+            My Orders <i class="fa-solid fa-bag-shopping text-floral"></i>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-danger" routerLink=""><i class="fa fa-sign-out text-danger"
+              aria-hidden="true"></i>Logout</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<router-outlet></router-outlet>
+
+
+<!-- Footer -->
+<footer class="bg-light text-dark pt-5 pb-3 shadow mt-5">
+  <div class="container">
+    <div class="row text-start d-flex justify-content-center align-items-center">
+      <!-- Customer Care -->
+      <div class="col-md-3 col-6 mb-4">
+        <h6 class="text-uppercase fw-bold mb-3">Customer Care</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-decoration-none text-dark">Help Center</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">How to Buy</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Shipping & Delivery</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Return Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-3 col-6 mb-4">
+        <h6 class="text-uppercase fw-bold mb-3">Quick Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-decoration-none text-dark">About Us</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Careers</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Press</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Affiliates</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-3 col-6 mb-4">
+        <h6 class="text-uppercase fw-bold mb-3">Top Categories</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-decoration-none text-dark">Make Up</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Hair Care</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Cosmetics</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Serums</a></li>
+        </ul>
+      </div>
+
+      <!-- Follow Us -->
+      <div class="col-md-3 col-6 mb-4">
+        <h6 class="text-uppercase fw-bold mb-3">Follow Us</h6>
+        <div class="d-flex gap-3">
+          <a href="#" class="text-dark fs-5"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-dark fs-5"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-dark fs-5"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="text-dark fs-5"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Note -->
+    <div class="text-center border-top pt-3">
+      <p class="mb-0 small text-muted">&copy; 2025 GlowNest. All rights reserved.</p>
+    </div>
+  </div>
+</footer>

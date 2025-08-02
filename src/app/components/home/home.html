@@ -1,0 +1,159 @@
+<!-- Carousel Section -->
+<div class="container-fluid">
+  <div id="homeCarousel" class="carousel slide carousel-fade shadow rounded" data-bs-ride="carousel"
+    data-bs-interval="3000">
+    <!-- Indicators -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="0" class="active" aria-current="true"
+        aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+    </div>
+
+    <!-- Slides -->
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <a routerLink="/user/view"><img
+            src="https://media6.ppl-media.com/tr:w-1280,c-at_max,pr-true,dpr-2/mediafiles/ecomm/misc/1753901046_alpsgoodness_ricewater_2596x836-1.jpeg"
+            class="d-block w-100 img-fluid" alt="Slide 1"></a>
+      </div>
+      <div class="carousel-item">
+        <a routerLink="/user/view"><img
+            src="https://media6.ppl-media.com/tr:w-1280,c-at_max,pr-true,dpr-2/mediafiles/ecomm/misc/1753857083_nybae_strobecream_2596x836.jpeg"
+            class="d-block w-100 img-fluid" alt="Slide 2"></a>
+      </div>
+      <div class="carousel-item">
+        <a routerLink="/user/view"><img
+            src="https://media6.ppl-media.com/tr:w-1280,c-at_max,pr-true,dpr-2/mediafiles/ecomm/misc/1727269781_1298x418-2.jpg"
+            class="d-block w-100 img-fluid" alt="Slide 3"></a>
+      </div>
+      <div class="carousel-item">
+        <a routerLink="/user/view"><img src="banner3.webp" class="d-block w-100 img-fluid" alt="Slide 4"></a>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#homeCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#homeCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</div>
+
+<div style="background-color: #ffe6f0; padding: 15px; border-radius: 10px;">
+  <marquee behavior="scroll" direction="left" scrollamount="6"
+    style="color: #d63384; font-weight: bold; font-size: 1.2rem;">
+    💖 Pay Day Sale is Live! Grab your favorite beauty products at just ₹299 only on GlowNest! 💅
+  </marquee>
+</div>
+
+
+<!-- Best Seller Banner -->
+<div class="container-fluid d-flex justify-content-center">
+  <h1 class="text-cursive text-decoration-underline"><i>Best Sellers</i></h1>
+</div>
+
+<!-- Best Seller Cards -->
+<div class="container py-5">
+  <div class="row g-4">
+    <ng-container *ngFor="let p of myproducts">
+      <div class="col-md-3" *ngIf="p.productCategory=='Hair Care'">
+        <div class="card h-100 shadow-sm border-0 rounded-4 hover-effect" style="cursor: pointer;"
+          (click)="opendetails(p.productId)">
+          <img [src]="p.productImage" class="card-img-top img-fluid equal-img" alt="{{p.productName}}">
+          <div class="card-body d-flex flex-column text-center">
+            <h5 class="card-title text-pink">{{p.productName}}</h5>
+            <p class="card-text text-muted">{{p.productDescription}}</p>
+            <p>
+              Price: <label class="badge bg-success">{{p.productPrice | currency:'INR'}}</label>
+            </p>
+
+          </div>
+        </div>
+      </div>
+    </ng-container>
+  </div>
+</div>
+
+<!-- Makeup Cards -->
+
+<div class="container-fluid d-flex justify-content-center">
+  <h1 class="text-cursive text-decoration-underline"><i>Make Up</i></h1>
+</div>
+
+
+<div class="container py-5">
+  <div class="row g-4">
+    <ng-container *ngFor="let p of myproducts">
+      <div class="col-md-3" *ngIf="p.productCategory=='Makeup'">
+        <div class="card h-100 shadow-sm border-0 rounded-4 hover-effect" style="cursor: pointer;"
+          (click)="opendetails(p.productId)">
+          <img [src]="p.productImage" class="card-img-top img-fluid equal-img" alt="{{p.productName}}">
+          <div class="card-body d-flex flex-column text-center">
+            <h5 class="card-title text-pink">{{p.productName}}</h5>
+            <p class="card-text text-muted">{{p.productDescription}}</p>
+            <p>
+              Price: <label class="badge bg-success">{{p.productPrice | currency:'INR'}}</label>
+            </p>
+
+          </div>
+        </div>
+      </div>
+    </ng-container>
+  </div>
+</div>
+
+<!--Features-->
+<div class="container my-5">
+  <div class="row text-center justify-content-center">
+    
+    <div class="col-md-3">
+      <div class="feature">
+        <div class="icon-bg">
+          <i class="fa-solid fa-tags"></i>
+        </div>
+        <h3>1900+ Brands</h3>
+        <p>1.2 Lakh Products</p>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="feature">
+        <div class="icon-bg">
+          <i class="fa-solid fa-truck-fast"></i>
+        </div>
+        <h3>Fast Delivery</h3>
+        <p>Across India</p>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="feature">
+        <div class="icon-bg">
+          <i class="fa-solid fa-rotate-left"></i>
+        </div>
+        <h3>Easy Returns</h3>
+        <p>7-Day Hassle-Free</p>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+  <div class="feature">
+    <div class="icon-bg">
+      <i class="fa-solid fa-gift"></i>
+    </div>
+    <h3>Exclusive Offers</h3>
+    <p>Special deals just for you</p>
+  </div>
+</div>
+
+
+  </div>
+</div>
+
+

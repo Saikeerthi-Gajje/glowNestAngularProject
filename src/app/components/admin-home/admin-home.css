@@ -1,0 +1,25 @@
+.text-purple {
+  color: #a855f7; /* violet */
+}
+.text-rose {
+  color: #f43f5e;
+}
+
+
+.stat-card {
+  background-color: #f8f9fa;
+  text-align: center;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  background-color: #ffffff;
+}
+

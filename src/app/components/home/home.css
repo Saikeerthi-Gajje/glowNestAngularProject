@@ -1,0 +1,50 @@
+.text-cursive {
+  font-family: 'Brush Script MT', cursive;
+  color: #e91e63;
+  font-weight: 500;
+}
+
+.text-pink{
+    color: #e91e63;
+}
+
+.btn-outline-pink {
+  border: 1px solid #e91e63;
+  color: #e91e63;
+}
+
+.btn-outline-pink:hover {
+  background-color: #e91e63;
+  color: black;
+}
+
+.hover-effect:hover {
+  box-shadow: 0 8px 20px rgba(233, 30, 99, 0.3);
+  transform: scale(1.02);
+  transition: all 0.3s ease;
+}
+
+
+.btn-outline-floral {
+  color: purple;
+}
+
+.feature {
+  text-align: center;
+  padding: 20px;
+}
+
+.icon-bg {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8d7da;
+  /* light pink */
+  color: #d63384;
+  /* darker pink icon color */
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 10px;
+  font-size: 24px;
+}

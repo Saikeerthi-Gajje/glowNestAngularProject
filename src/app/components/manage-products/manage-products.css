@@ -1,0 +1,7 @@
+.card-hover {
+  transition: box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+  box-shadow: 0 0.8rem 1.5rem rgba(0, 0, 0, 0.2); /* Subtle elevated shadow */
+}

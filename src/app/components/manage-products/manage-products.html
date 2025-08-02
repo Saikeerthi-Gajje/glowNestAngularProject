@@ -1,0 +1,70 @@
+<div class="container py-4">
+    <h2 class="mb-4 text-center">Manage Products</h2>
+
+    <div class="row g-4">
+        <div class="col-md-4" *ngFor="let p of myproducts">
+            <div class="card h-100 border-0 rounded-4 card-hover">
+
+                <img [src]="p.productImage" class="card-img-top object-fit-cover" alt="{{p.productName}}"
+                    style="height: 200px; width: 100%; object-fit: cover;" />
+
+                <div class="card-body  text-center">
+                    <h5 class="card-title">{{ p.productName }}</h5>
+                    <p class="card-text text-muted small">{{ p.productDescription }}</p>
+                    <p class="fw-bold">Price:
+                        <span class="badge bg-primary">{{ p.productPrice | currency:'INR' }}</span>
+                    </p>
+                </div>
+
+                <div class="d-flex justify-content-center mb-3">
+                    <button class="btn btn-sm btn-danger me-1" (click)="deleteNow(p.productId)">
+                        <i class="fa-solid fa-trash me-1"></i>Delete
+                    </button>
+                    <button class="btn btn-sm btn-warning" (click)="updatecontent(p)" data-bs-toggle="modal"
+                        data-bs-target="#updatemodal">
+                        <i class="fa-solid fa-edit me-1"></i>Edit
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Update Modal -->
+<div *ngIf="updateobj">
+    <div class="modal fade" id="updatemodal">
+        <div class="modal-dialog">
+            <div class="modal-content rounded-3">
+                <div class="modal-header">
+                    <h5 class="modal-title">Update Product</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label class="form-label">Product Name</label>
+                        <input type="text" class="form-control" [(ngModel)]="updateobj.productName">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Product Description</label>
+                        <textarea class="form-control" rows="2" [(ngModel)]="updateobj.productDescription"></textarea>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Product Price</label>
+                        <input type="number" class="form-control" [(ngModel)]="updateobj.productPrice">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Product Image URL</label>
+                        <input type="text" class="form-control" [(ngModel)]="updateobj.productImage">
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn btn-warning" (click)="updatenow()" data-bs-dismiss="modal">Update
+                        Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

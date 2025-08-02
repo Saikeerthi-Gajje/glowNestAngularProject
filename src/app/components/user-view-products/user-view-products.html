@@ -1,0 +1,24 @@
+<div class="container d-flex justify-content-center align-items-center">
+    <h1><i>Shop All Products</i></h1>
+</div>
+
+<div class="container py-5">
+    <div class="row g-4">
+
+        <div class="col-md-4" *ngFor="let p of myproducts">
+            <div class="card h-100 shadow-sm hover-shadow rounded-4 border-0">
+
+                <img [src]="p.productImage" class="card-img-top img-fluid equal-img" alt="{{p.productName}}"
+                    style="cursor:pointer;" (click)="opendetails(p.productId)">
+
+                <div class="card-body d-flex flex-column text-center">
+                    <h5 class="card-title text-pink">{{p.productName}}</h5>
+                    <p class="card-text ">{{p.productDescription}}</p>
+                    <p>Price:<label for="" class="badge bg-primary">{{p.productPrice |currency:'INR'}}</label></p>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>

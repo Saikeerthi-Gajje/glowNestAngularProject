@@ -1,0 +1,81 @@
+<div class="container my-5">
+  <div class="row p-4 shadow rounded bg-white border border-light">
+    <!-- Title -->
+    <div class="col-md-12 text-center mb-4">
+      <h1 class="text-floral fw-bold">{{ obj.productName }}</h1>
+    </div>
+
+    <!-- Product Image -->
+    <div class="col-md-5 text-center">
+      <img [src]="obj.productImage" class="img-fluid rounded border" alt="Product Image" style="max-height: 350px;">
+    </div>
+
+    <!-- Product Info -->
+    <div class="col-md-7">
+      <h3 class=" mb-3">{{ obj.productName }}</h3>
+      <p class="text-muted">{{ obj.productDescription }}</p>
+      <p class="fs-5">
+        <span class="badge bg-success text-white">MRP: ₹{{ obj.productPrice }}</span>
+      </p>
+      <div class="text-success">
+  <i class="fa-solid fa-star"></i>
+  <i class="fa-solid fa-star"></i>
+  <i class="fa-solid fa-star"></i>
+  <i class="fa-solid fa-star"></i>
+  <i class="fa-regular fa-star"></i>
+</div>
+
+
+      <div class="mt-4 d-flex flex-wrap gap-3">
+        <button class="btn btn-floral px-4" (click)="addNow()">
+          <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+        <button class="btn btn-floral px-4" (click)="selectproduct(obj)" data-bs-toggle="modal"
+          data-bs-target="#mymodal">
+          <i class="bi bi-bag-heart-fill"></i> Buy Now
+        </button>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="mymodal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content shadow-sm border-0 rounded-4">
+      <div class="modal-header bg-floral text-white rounded-top-4">
+        <h5 class="modal-title fw-bold">{{ product.productName }}</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body p-4">
+        <div class="mb-3">
+          <label class="form-label">Product Name</label>
+          <input type="text" class="form-control" [(ngModel)]="product.productName" disabled>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Product Price</label>
+          <input type="text" class="form-control" [(ngModel)]="product.productPrice" disabled>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Username</label>
+          <input type="text" class="form-control" [(ngModel)]="username" disabled>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Delivery Address</label>
+          <textarea class="form-control" rows="2" [(ngModel)]="address" placeholder="Enter delivery address"></textarea>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Phone Number</label>
+          <input type="tel" class="form-control" [(ngModel)]="phone" placeholder="Enter phone number">
+        </div>
+      </div>
+
+      <div class="modal-footer bg-light rounded-bottom-4">
+        <button class="btn btn-floral" (click)="ordernow()">Order Now</button>
+        <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button>
+      </div>
+    </div>
+  </div>
+</div>
